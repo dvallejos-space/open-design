@@ -1,0 +1,19 @@
+{
+  "candidateId": "c67cdf36-3e8c-4247-a5f6-fd3d45620e7e",
+  "projectId": "4f8fa432-b5b8-4937-8131-0c30490d19e2",
+  "runId": "e762eeda-7f25-45c7-a75b-f3231e1bb4df",
+  "conversationId": "1de8131b-7c3a-4411-81e8-d36e620c2fe0",
+  "provenance": {
+    "summary": "Detected from mr417cyu-design.md after a successful run.",
+    "detectedAt": 1785363257623
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mr417cyu-design.md",
+      "label": "mr417cyu-design.md",
+      "size": 24880,
+      "copied": true
+    }
+  ]
+}
